@@ -1,0 +1,278 @@
+
+/* 1. Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F6F1;
+    color: #252525;
+    line-height: 1.7;
+}
+
+/* 2. Navigation */
+header {
+    background-color: #F8F6F1;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #B18A45;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #252525;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #B18A45;
+}
+
+/* 3. Hero Section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.subtitle {
+    color: #B18A45;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #B18A45;
+}
+
+.hero-description {
+    color: #666;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #252525;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #B18A45;
+}
+
+/* 4. Hero Image */
+.hero-image {
+    width: 42%;
+    min-height: 420px;
+    background-color: #E8E2D7;
+    border-radius: 4px;
+}
+
+/* 5. About Section */
+.about {
+    padding: 90px 15%;
+    text-align: center;
+    background-color: white;
+}
+
+.about h2,
+.achievements h2,
+.timeline h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #666;
+    font-size: 17px;
+}
+
+/* 6. Achievements Section */
+.achievements {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.achievement-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.achievement-card {
+    background-color: white;
+    padding: 35px 25px;
+    border-bottom: 3px solid #B18A45;
+}
+
+.achievement-card h3 {
+    color: #B18A45;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+/* 7. Timeline Section */
+.timeline {
+    background-color: #252525;
+    color: white;
+    padding: 90px 15%;
+}
+
+.timeline h2 {
+    text-align: center;
+    color: #D4B477;
+}
+
+.timeline-item {
+    border-left: 2px solid #B18A45;
+    padding: 10px 25px;
+    margin: 25px 0;
+}
+
+.timeline-item h3 {
+    color: #D4B477;
+    font-size: 22px;
+}
+
+/* 8. Quote Section */
+.quote {
+    text-align: center;
+    padding: 90px 12%;
+    background-color: #EEE9DF;
+}
+
+.quote blockquote {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-style: italic;
+}
+
+.quote p {
+    color: #B18A45;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* 9. Footer */
+footer {
+    background-color: #252525;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+}
+
+/* 10. Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero-image {
+        width: 100%;
+        min-height: 300px;
+    }
+
+    .achievement-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .timeline {
+        padding: 65px 8%;
+    }
+}
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 420px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.quote h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 25px;
+    color: #B18A45;
+}
+
+.quote blockquote {
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+    font-style: italic;
+    line-height: 1.7;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.quote-author {
+    margin-top: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}

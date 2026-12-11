@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Authentication</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="auth-container">
+
+        <h1>Welcome Back</h1>
+        <p class="subtitle">Please login to your account</p>
+
+        <form id="loginForm">
+
+            <div class="input-group">
+                <label for="loginEmail">Email Address</label>
+                <input type="email" id="loginEmail"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label for="loginPassword">Password</label>
+                <input type="password" id="loginPassword"
+                       placeholder="Enter your password" required>
+            </div>
+
+            <button type="submit">Login</button>
+
+            <p id="loginMessage" class="message"></p>
+
+        </form>
+
+        <p class="switch-text">
+            Don't have an account?
+            <a href="#" id="showRegister">Register</a>
+        </p>
+
+        <form id="registerForm" class="hidden">
+
+            <h2>Create Account</h2>
+
+            <div class="input-group">
+                <label for="registerName">Full Name</label>
+                <input type="text" id="registerName"
+                       placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="registerEmail">Email Address</label>
+                <input type="email" id="registerEmail"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label for="registerPassword">Password</label>
+                <input type="password" id="registerPassword"
+                       placeholder="Create a password" required>
+            </div>
+
+            <div class="input-group">
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword"
+                       placeholder="Confirm your password" required>
+            </div>
+
+            <button type="submit">Register</button>
+
+            <p id="registerMessage" class="message"></p>
+
+            <p class="switch-text">
+                Already have an account?
+                <a href="#" id="showLogin">Login</a>
+            </p>
+
+        </form>
+
+        <section id="dashboard" class="hidden">
+            <h2>Login Successful!</h2>
+            <p id="welcomeMessage"></p>
+            <button id="logoutBtn">Logout</button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
